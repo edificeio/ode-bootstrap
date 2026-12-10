@@ -5,9 +5,9 @@
 * Développeur(s) : Edifice
 * Description : UI boostrap framework for entcore and Edifice Framework.
 
-# ODE Bootstrap Framework
+# Edifice Bootstrap Framework
 
-ODE Bootstrap is a CSS framework containing all the UI components used by our ENT.
+Edifice Bootstrap is a CSS framework containing all the UI components used by our ENT.
 This framework is based on bootstrap 5.2.
 
 ## Install
